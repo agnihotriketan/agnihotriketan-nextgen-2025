@@ -103,7 +103,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
           >
             <h2 className="text-2xl md:text-3xl font-medium mb-6">
-              Senior Full-Stack Engineer & Technology Consultant
+              Senior Full-Stack Engineer 
             </h2>
           </motion.div>
 
@@ -113,7 +113,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.4 }}
           >
             <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-              With 11+ years of experience building scalable applications, authoring technical books, and consulting for
+              With 13+ years of experience building scalable applications, authoring technical books, and consulting for
               startups and enterprises.
             </p>
           </motion.div>
@@ -141,7 +141,7 @@ export default function Hero() {
             className="flex justify-center gap-6 mt-12"
           >
             <Link
-              href="https://github.com/"
+              href="https://github.com/agnihotriketan"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -150,7 +150,7 @@ export default function Hero() {
               <Github size={24} />
             </Link>
             <Link
-              href="https://twitter.com/"
+              href="https://twitter.com/KetanAgnihotri"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -159,7 +159,7 @@ export default function Hero() {
               <Twitter size={24} />
             </Link>
             <Link
-              href="https://linkedin.com/in/"
+              href="https://linkedin.com/in/KetanAgnihotri"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"

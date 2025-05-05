@@ -10,7 +10,7 @@ import ThoughtLeadership from "@/components/thought-leadership"
 import ChatInterface from "@/components/chat-interface"
 
 export const metadata: Metadata = {
-  title: "Ketan | Senior Full-Stack Engineer & Technology Consultant",
+  title: "Ketan | Senior Full-Stack Engineer",
   description:
     "Personal website of Ketan, a senior full-stack software engineer and technology consultant with 13+ years of experience.",
 }
